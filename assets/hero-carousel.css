@@ -19,3 +19,20 @@
 @media(max-width:1264px){.hero-slide:not(:first-child):before{left:-32px;right:-32px}}
 @media(max-width:760px){.hero-slide:not(:first-child){min-height:650px;display:flex;flex-direction:column;align-items:stretch;justify-content:space-between;padding-top:18px}.hero-slide:not(:first-child):before{inset:-52px -18px -10px;background:linear-gradient(180deg,#06142df5 0%,#06142dc2 44%,#06142d55 78%,#06142dc9 100%),var(--hero-photo) 68% center/cover no-repeat}.hero-slide:not(:first-child) .hero-shot{width:min(250px,65%);align-self:flex-end;margin:0 0 16px}.hero-slide:not(:first-child) .tech-panel{width:min(350px,100%);align-self:flex-end;margin:0 0 16px}}
 .hero-slide.ruby-slide{--hero-photo:url('/assets/hero-digigalla.png')}.hero-slide:nth-child(6){--hero-photo:url('/assets/hero-team.png')}
+.hero-slide:nth-child(6){--hero-photo:url('/assets/hero-technology.png')}
+.hero-brand{display:inline-flex;align-items:center;justify-content:center;background:#fff;border-radius:12px;padding:8px 13px;margin-bottom:18px;min-width:112px;height:57px;box-shadow:0 8px 25px #0003}.hero-brand img{display:block;max-width:150px;max-height:41px;object-fit:contain}.ruby-slide .hero-brand{height:68px}.ruby-slide .hero-brand img{max-height:55px}
+.hero-slide.ruby-slide:before{background:linear-gradient(90deg,#06142d 0%,#06142df2 36%,#06142d66 68%,#06142d22 100%),url('/assets/rubyskitchen-portrait.png') right 46%/auto 100% no-repeat,linear-gradient(110deg,#06142d,#4c2e26)}
+@media(max-width:760px){.hero-brand{height:48px;margin-bottom:14px}.hero-brand img{max-height:34px;max-width:125px}.ruby-slide .hero-brand{height:55px}.ruby-slide .hero-brand img{max-height:43px}.hero-slide.ruby-slide:before{background:linear-gradient(180deg,#06142df7 0%,#06142de6 43%,#06142d55 74%,#06142d99 100%),url('/assets/rubyskitchen-portrait.png') right bottom/auto 85% no-repeat,linear-gradient(110deg,#06142d,#4c2e26)}}
+.hero-slide[hidden]{display:none!important}
+/* Serve smaller hero images on phones and tablets. */
+@media(max-width:1024px){
+ .hero-slide:first-child:before{background-image:linear-gradient(90deg,#06142d 0%,#06142de8 28%,#06142d76 58%,#06142d1c 100%),url('/assets/hero-team-tablet.webp')}
+ .hero-slide:nth-child(2){--hero-photo:url('/assets/hero-staffsy-tablet.webp')}.hero-slide:nth-child(3){--hero-photo:url('/assets/hero-quotsy-tablet.webp')}.hero-slide:nth-child(4){--hero-photo:url('/assets/hero-digigalla-tablet.webp')}.hero-slide:nth-child(6){--hero-photo:url('/assets/hero-technology-tablet.webp')}
+ .hero-slide.ruby-slide:before{background-image:linear-gradient(90deg,#06142d 0%,#06142df2 36%,#06142d66 68%,#06142d22 100%),url('/assets/rubyskitchen-portrait-tablet.webp'),linear-gradient(110deg,#06142d,#4c2e26)}
+}
+@media(max-width:760px){
+ .hero-slide:first-child:before{background-image:linear-gradient(180deg,#06142df2 0%,#06142db8 46%,#06142d20 85%),url('/assets/hero-team-mobile.webp')}
+ .hero-slide:nth-child(2){--hero-photo:url('/assets/hero-staffsy-mobile.webp')}.hero-slide:nth-child(3){--hero-photo:url('/assets/hero-quotsy-mobile.webp')}.hero-slide:nth-child(4){--hero-photo:url('/assets/hero-digigalla-mobile.webp')}.hero-slide:nth-child(6){--hero-photo:url('/assets/hero-technology-mobile.webp')}
+ .hero-slide.ruby-slide:before{background-image:linear-gradient(180deg,#06142df7 0%,#06142de6 43%,#06142d55 74%,#06142d99 100%),url('/assets/rubyskitchen-portrait-mobile.webp'),linear-gradient(110deg,#06142d,#4c2e26)}
+}
+@media(min-width:761px) and (max-width:900px){.menu-toggle{display:block}.nav{display:none;position:absolute;left:0;right:0;top:78px;background:#fff;padding:20px;box-shadow:0 15px 25px #001d4017;align-items:stretch;flex-direction:column}.nav.open{display:flex}.nav a{padding:5px}}
