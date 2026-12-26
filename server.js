@@ -363,7 +363,7 @@ export function createApp({
     res
       .type("xml")
       .send(
-        `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${["/", "/contact.html", "/apply"].map((p) => `<url><loc>${base}${p}</loc></url>`).join("")}</urlset>`,
+        `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${["/", "/contact.html", "/apply", "/pages/company.html", "/pages/capabilities.html", "/pages/work.html", "/insights/", "/insights/from-problem-to-product.html", "/insights/building-useful-business-platforms.html", "/insights/technology-for-everyday-commerce.html", ...["staffsy", "quotsy", "quicksy", "digigalla", "kutumbsy", "localisy", "cutzncurlz", "yovoedge", "rubyskitchen"].map(name => `/projects/${name}.html`)].map((p) => `<url><loc>${base}${p}</loc></url>`).join("")}</urlset>`,
       );
   });
   // Explicit public routes: never expose source, credentials, tests, or bucket data.
@@ -389,6 +389,15 @@ export function createApp({
       dotfiles: "deny",
     }),
   );
+  app.use(
+    "/projects",
+    express.static(path.join(root, "projects"), {
+      index: false,
+      dotfiles: "deny",
+    }),
+  );
+  app.use("/pages", express.static(path.join(root, "pages"), { index: false, dotfiles: "deny" }));
+  app.use("/insights", express.static(path.join(root, "insights"), { index: "index.html", dotfiles: "deny" }));
   for (const name of ["logo.png", "srijan-labs.png", "srijan-labs-1.png"])
     app.get(`/${name}`, (req, res) => res.sendFile(path.join(root, name)));
   app.use((error, req, res, next) => {
