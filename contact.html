@@ -128,6 +128,11 @@ select.form-input { cursor: pointer; appearance: none; background-image: url("da
   .form-row, .checkbox-grid { grid-template-columns: 1fr; }
   h1 { font-size: 38px; line-height: 1.2; }
 }
+@media (max-width: 600px) {
+  nav { height: auto; min-height: 64px; padding: 12px 20px; flex-wrap: wrap; justify-content: flex-start; gap: 8px; }
+  .nav-logo { width: 100%; }
+  .nav-back { padding: 7px 10px; }
+}
 </style>
 </head>
 <body>
@@ -137,6 +142,7 @@ select.form-input { cursor: pointer; appearance: none; background-image: url("da
     <div class="nav-logo-badge">S</div>
     Srijan Labs
   </a>
+  <a href="/pages/resources.html" class="nav-back">Resources</a>
   <a href="/apply" class="nav-back">Apply ↗</a>
   <a href="index.html" class="nav-back">← Back to site</a>
 </nav>

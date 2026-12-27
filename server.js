@@ -363,7 +363,7 @@ export function createApp({
     res
       .type("xml")
       .send(
-        `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${["/", "/contact.html", "/apply", "/pages/company.html", "/pages/capabilities.html", "/pages/work.html", "/insights/", "/insights/from-problem-to-product.html", "/insights/building-useful-business-platforms.html", "/insights/technology-for-everyday-commerce.html", ...["staffsy", "quotsy", "quicksy", "digigalla", "kutumbsy", "localisy", "cutzncurlz", "yovoedge", "rubyskitchen"].map(name => `/projects/${name}.html`)].map((p) => `<url><loc>${base}${p}</loc></url>`).join("")}</urlset>`,
+        `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${["/", "/contact.html", "/apply", "/pages/company.html", "/pages/capabilities.html", "/pages/work.html", "/pages/resources.html", "/insights/", "/insights/from-problem-to-product.html", "/insights/building-useful-business-platforms.html", "/insights/technology-for-everyday-commerce.html", ...["staffsy", "quotsy", "quicksy", "digigalla", "kutumbsy", "localisy", "cutzncurlz", "yovoedge", "rubyskitchen"].map(name => `/projects/${name}.html`)].map((p) => `<url><loc>${base}${p}</loc></url>`).join("")}</urlset>`,
       );
   });
   // Explicit public routes: never expose source, credentials, tests, or bucket data.
